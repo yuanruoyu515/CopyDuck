@@ -8,7 +8,7 @@
   <img alt="macOS 14+" src="https://img.shields.io/badge/macOS-14%2B-18181B?logo=apple&logoColor=white">
   <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple_Silicon-arm64-18181B">
   <img alt="Swift, system frameworks only" src="https://img.shields.io/badge/Swift-system_frameworks_only-F2A33A?logo=swift&logoColor=white">
-  <a href="https://www.threads.com/@realtimyry"><img alt="Threads @realtimyry" src="https://img.shields.io/badge/Threads-@realtimyry-18181B?logo=threads&logoColor=white"></a>
+  <a href="https://www.threads.com/@emotionalsupportoaster"><img alt="Threads @emotionalsupportoaster" src="https://img.shields.io/badge/Threads-@emotionalsupportoaster-18181B?logo=threads&logoColor=white"></a>
 </p>
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English** · [Three-language introduction](https://yuanruoyu515.github.io/CopyDuck/en/index.html) · [All releases](https://github.com/yuanruoyu515/CopyDuck/releases)
@@ -152,4 +152,4 @@ zsh scripts/package.sh
 
 Section icons: [Phosphor Icons](https://phosphoricons.com) (MIT).
 
-Made by Ruoyu. Find me on Threads: [@realtimyry](https://www.threads.com/@realtimyry).
+Made by Ruoyu. Find me on Threads: [@emotionalsupportoaster](https://www.threads.com/@emotionalsupportoaster).

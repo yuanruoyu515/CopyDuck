@@ -75,7 +75,7 @@ for language, text in config["languages"].items():
   <img alt="macOS 14+" src="https://img.shields.io/badge/macOS-14%2B-18181B?logo=apple&logoColor=white">
   <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple_Silicon-arm64-18181B">
   <img alt="Swift, system frameworks only" src="https://img.shields.io/badge/Swift-system_frameworks_only-F2A33A?logo=swift&logoColor=white">
-  <a href="https://www.threads.com/@realtimyry"><img alt="Threads @realtimyry" src="https://img.shields.io/badge/Threads-@realtimyry-18181B?logo=threads&logoColor=white"></a>
+  <a href="https://www.threads.com/@emotionalsupportoaster"><img alt="Threads @emotionalsupportoaster" src="https://img.shields.io/badge/Threads-@emotionalsupportoaster-18181B?logo=threads&logoColor=white"></a>
 </p>
 
 {languages} · [{text['homeLink']}]({homepage}{paths[language]}) · [{text['allReleases']}]({repo}/releases)
